@@ -28,8 +28,8 @@ class TestRegexPatterns:
                 "aws_secret_access_key = 'wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY'",
                 "AWS Secret Access Key",
             ),
-            (f'stripe.api_key = "{"sk_" + "live_"}51NzT12ExampleKeyXYZ9876543210123456"', "Stripe"),
-            (f"STRIPE_RESTRICTED = '{\"rk_\" + \"live_\"}51NzT12ExampleRestrictedKey98765'", "Stripe"),
+            ('stripe.api_key = "' + "sk_" + 'live_51NzT12ExampleKeyXYZ9876543210123456"', "Stripe"),
+            ("STRIPE_RESTRICTED = '" + "rk_" + "live_51NzT12ExampleRestrictedKey98765'", "Stripe"),
             (
                 'OPENAI_API_KEY = "sk-proj-abc123xyz456_very_long_secret_key_value_here_7890"',
                 "OpenAI",
