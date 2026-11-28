@@ -1,0 +1,110 @@
+<svg class="rich-terminal" viewBox="0 0 994 440.4" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    .terminal-591293001-matrix {
+        font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-591293001-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    .terminal-591293001-r1 { fill: #39c5cf;font-weight: bold }
+.terminal-591293001-r2 { fill: #e6edf3 }
+.terminal-591293001-r3 { fill: #ffffff;font-weight: bold }
+.terminal-591293001-r4 { fill: #e6edf3;font-style: italic; }
+.terminal-591293001-r5 { fill: #f85149;font-weight: bold;font-style: italic; }
+.terminal-591293001-r6 { fill: #f85149;font-weight: bold }
+.terminal-591293001-r7 { fill: #39c5cf }
+.terminal-591293001-r8 { fill: #bc8cff }
+.terminal-591293001-r9 { fill: #f2cc60 }
+.terminal-591293001-r10 { fill: #f85149 }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-591293001-clip-terminal">
+      <rect x="0" y="0" width="975.0" height="389.4" />
+    </clipPath>
+    <clipPath id="terminal-591293001-line-0">
+    <rect x="0" y="1.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-1">
+    <rect x="0" y="25.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-2">
+    <rect x="0" y="50.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-3">
+    <rect x="0" y="74.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-4">
+    <rect x="0" y="99.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-5">
+    <rect x="0" y="123.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-6">
+    <rect x="0" y="147.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-7">
+    <rect x="0" y="172.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-8">
+    <rect x="0" y="196.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-9">
+    <rect x="0" y="221.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-10">
+    <rect x="0" y="245.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-11">
+    <rect x="0" y="269.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-12">
+    <rect x="0" y="294.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-13">
+    <rect x="0" y="318.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-591293001-line-14">
+    <rect x="0" y="343.1" width="976" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0d1117" stroke="#30363d" stroke-width="1" x="1" y="1" width="992" height="438.4" rx="12"/><text class="terminal-591293001-title" fill="#e6edf3" text-anchor="middle" x="496" y="27">Pass&#160;1&#160;—&#160;Offline&#160;Secret&#160;&amp;&#160;Entropy&#160;Gate&#160;(&lt;50ms)</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-591293001-clip-terminal)">
+    
+    <g class="terminal-591293001-matrix">
+    <text class="terminal-591293001-r1" x="0" y="20" textLength="12.2" clip-path="url(#terminal-591293001-line-0)">$</text><text class="terminal-591293001-r3" x="24.4" y="20" textLength="170.8" clip-path="url(#terminal-591293001-line-0)">git&#160;commit&#160;-m&#160;</text><text class="terminal-591293001-r3" x="195.2" y="20" textLength="427" clip-path="url(#terminal-591293001-line-0)">&quot;feat:&#160;add&#160;stripe&#160;checkout&#160;service&quot;</text><text class="terminal-591293001-r2" x="976" y="20" textLength="12.2" clip-path="url(#terminal-591293001-line-0)">
+</text><text class="terminal-591293001-r2" x="976" y="44.4" textLength="12.2" clip-path="url(#terminal-591293001-line-1)">
+</text><text class="terminal-591293001-r5" x="134.2" y="68.8" textLength="610" clip-path="url(#terminal-591293001-line-2)">🚨&#160;Pass&#160;1:&#160;Leaked&#160;Secrets&#160;Detected&#160;(Commit&#160;Blocked)</text><text class="terminal-591293001-r2" x="976" y="68.8" textLength="12.2" clip-path="url(#terminal-591293001-line-2)">
+</text><text class="terminal-591293001-r2" x="0" y="93.2" textLength="902.8" clip-path="url(#terminal-591293001-line-3)">┌───────────────────────────┬──────┬───────────────────┬─────────────────┐</text><text class="terminal-591293001-r2" x="976" y="93.2" textLength="12.2" clip-path="url(#terminal-591293001-line-3)">
+</text><text class="terminal-591293001-r2" x="0" y="117.6" textLength="12.2" clip-path="url(#terminal-591293001-line-4)">│</text><text class="terminal-591293001-r6" x="24.4" y="117.6" textLength="305" clip-path="url(#terminal-591293001-line-4)">File&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-591293001-r2" x="341.6" y="117.6" textLength="12.2" clip-path="url(#terminal-591293001-line-4)">│</text><text class="terminal-591293001-r6" x="366" y="117.6" textLength="48.8" clip-path="url(#terminal-591293001-line-4)">Line</text><text class="terminal-591293001-r2" x="427" y="117.6" textLength="12.2" clip-path="url(#terminal-591293001-line-4)">│</text><text class="terminal-591293001-r6" x="451.4" y="117.6" textLength="207.4" clip-path="url(#terminal-591293001-line-4)">Secret&#160;Type&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-591293001-r2" x="671" y="117.6" textLength="12.2" clip-path="url(#terminal-591293001-line-4)">│</text><text class="terminal-591293001-r6" x="695.4" y="117.6" textLength="183" clip-path="url(#terminal-591293001-line-4)">Masked&#160;Preview&#160;</text><text class="terminal-591293001-r2" x="890.6" y="117.6" textLength="12.2" clip-path="url(#terminal-591293001-line-4)">│</text><text class="terminal-591293001-r2" x="976" y="117.6" textLength="12.2" clip-path="url(#terminal-591293001-line-4)">
+</text><text class="terminal-591293001-r2" x="0" y="142" textLength="902.8" clip-path="url(#terminal-591293001-line-5)">├───────────────────────────┼──────┼───────────────────┼─────────────────┤</text><text class="terminal-591293001-r2" x="976" y="142" textLength="12.2" clip-path="url(#terminal-591293001-line-5)">
+</text><text class="terminal-591293001-r2" x="0" y="166.4" textLength="12.2" clip-path="url(#terminal-591293001-line-6)">│</text><text class="terminal-591293001-r7" x="24.4" y="166.4" textLength="305" clip-path="url(#terminal-591293001-line-6)">payments/stripe_client.py</text><text class="terminal-591293001-r2" x="341.6" y="166.4" textLength="12.2" clip-path="url(#terminal-591293001-line-6)">│</text><text class="terminal-591293001-r8" x="366" y="166.4" textLength="48.8" clip-path="url(#terminal-591293001-line-6)">&#160;&#160;18</text><text class="terminal-591293001-r2" x="427" y="166.4" textLength="12.2" clip-path="url(#terminal-591293001-line-6)">│</text><text class="terminal-591293001-r9" x="451.4" y="166.4" textLength="207.4" clip-path="url(#terminal-591293001-line-6)">AWS&#160;Access&#160;Key&#160;ID</text><text class="terminal-591293001-r2" x="671" y="166.4" textLength="12.2" clip-path="url(#terminal-591293001-line-6)">│</text><text class="terminal-591293001-r10" x="695.4" y="166.4" textLength="183" clip-path="url(#terminal-591293001-line-6)">AKIA...7X9Q&#160;&#160;&#160;&#160;</text><text class="terminal-591293001-r2" x="890.6" y="166.4" textLength="12.2" clip-path="url(#terminal-591293001-line-6)">│</text><text class="terminal-591293001-r2" x="976" y="166.4" textLength="12.2" clip-path="url(#terminal-591293001-line-6)">
+</text><text class="terminal-591293001-r2" x="0" y="190.8" textLength="12.2" clip-path="url(#terminal-591293001-line-7)">│</text><text class="terminal-591293001-r7" x="24.4" y="190.8" textLength="305" clip-path="url(#terminal-591293001-line-7)">payments/stripe_client.py</text><text class="terminal-591293001-r2" x="341.6" y="190.8" textLength="12.2" clip-path="url(#terminal-591293001-line-7)">│</text><text class="terminal-591293001-r8" x="366" y="190.8" textLength="48.8" clip-path="url(#terminal-591293001-line-7)">&#160;&#160;19</text><text class="terminal-591293001-r2" x="427" y="190.8" textLength="12.2" clip-path="url(#terminal-591293001-line-7)">│</text><text class="terminal-591293001-r9" x="451.4" y="190.8" textLength="207.4" clip-path="url(#terminal-591293001-line-7)">Stripe&#160;Live&#160;Key&#160;&#160;</text><text class="terminal-591293001-r2" x="671" y="190.8" textLength="12.2" clip-path="url(#terminal-591293001-line-7)">│</text><text class="terminal-591293001-r10" x="695.4" y="190.8" textLength="183" clip-path="url(#terminal-591293001-line-7)">sk_live_...4f9A</text><text class="terminal-591293001-r2" x="890.6" y="190.8" textLength="12.2" clip-path="url(#terminal-591293001-line-7)">│</text><text class="terminal-591293001-r2" x="976" y="190.8" textLength="12.2" clip-path="url(#terminal-591293001-line-7)">
+</text><text class="terminal-591293001-r2" x="0" y="215.2" textLength="902.8" clip-path="url(#terminal-591293001-line-8)">└───────────────────────────┴──────┴───────────────────┴─────────────────┘</text><text class="terminal-591293001-r2" x="976" y="215.2" textLength="12.2" clip-path="url(#terminal-591293001-line-8)">
+</text><text class="terminal-591293001-r2" x="976" y="239.6" textLength="12.2" clip-path="url(#terminal-591293001-line-9)">
+</text><text class="terminal-591293001-r10" x="0" y="264" textLength="24.4" clip-path="url(#terminal-591293001-line-10)">┌─</text><text class="terminal-591293001-r10" x="24.4" y="264" textLength="268.4" clip-path="url(#terminal-591293001-line-10)">──────────────────────</text><text class="terminal-591293001-r6" x="305" y="264" textLength="353.8" clip-path="url(#terminal-591293001-line-10)">Commit&#160;Blocked&#160;by&#160;CommitGuard</text><text class="terminal-591293001-r10" x="671" y="264" textLength="280.6" clip-path="url(#terminal-591293001-line-10)">───────────────────────</text><text class="terminal-591293001-r10" x="951.6" y="264" textLength="24.4" clip-path="url(#terminal-591293001-line-10)">─┐</text><text class="terminal-591293001-r2" x="976" y="264" textLength="12.2" clip-path="url(#terminal-591293001-line-10)">
+</text><text class="terminal-591293001-r10" x="0" y="288.4" textLength="12.2" clip-path="url(#terminal-591293001-line-11)">│</text><text class="terminal-591293001-r6" x="24.4" y="288.4" textLength="927.2" clip-path="url(#terminal-591293001-line-11)">✖&#160;Found&#160;2&#160;leaked&#160;credential(s)&#160;in&#160;staged&#160;changes&#160;(offline&#160;scan&#160;—&#160;0&#160;external&#160;</text><text class="terminal-591293001-r10" x="963.8" y="288.4" textLength="12.2" clip-path="url(#terminal-591293001-line-11)">│</text><text class="terminal-591293001-r2" x="976" y="288.4" textLength="12.2" clip-path="url(#terminal-591293001-line-11)">
+</text><text class="terminal-591293001-r10" x="0" y="312.8" textLength="12.2" clip-path="url(#terminal-591293001-line-12)">│</text><text class="terminal-591293001-r6" x="24.4" y="312.8" textLength="183" clip-path="url(#terminal-591293001-line-12)">requests&#160;sent).</text><text class="terminal-591293001-r10" x="963.8" y="312.8" textLength="12.2" clip-path="url(#terminal-591293001-line-12)">│</text><text class="terminal-591293001-r2" x="976" y="312.8" textLength="12.2" clip-path="url(#terminal-591293001-line-12)">
+</text><text class="terminal-591293001-r10" x="0" y="337.2" textLength="12.2" clip-path="url(#terminal-591293001-line-13)">│</text><text class="terminal-591293001-r6" x="24.4" y="337.2" textLength="829.6" clip-path="url(#terminal-591293001-line-13)">Remove&#160;secrets&#160;from&#160;source&#160;files&#160;and&#160;load&#160;via&#160;environment&#160;variables.</text><text class="terminal-591293001-r10" x="963.8" y="337.2" textLength="12.2" clip-path="url(#terminal-591293001-line-13)">│</text><text class="terminal-591293001-r2" x="976" y="337.2" textLength="12.2" clip-path="url(#terminal-591293001-line-13)">
+</text><text class="terminal-591293001-r10" x="0" y="361.6" textLength="12.2" clip-path="url(#terminal-591293001-line-14)">│</text><text class="terminal-591293001-r6" x="24.4" y="361.6" textLength="854" clip-path="url(#terminal-591293001-line-14)">Emergency&#160;bypass:&#160;git&#160;commit&#160;--no-verify&#160;or&#160;commitguard&#160;check&#160;--bypass</text><text class="terminal-591293001-r10" x="963.8" y="361.6" textLength="12.2" clip-path="url(#terminal-591293001-line-14)">│</text><text class="terminal-591293001-r2" x="976" y="361.6" textLength="12.2" clip-path="url(#terminal-591293001-line-14)">
+</text><text class="terminal-591293001-r10" x="0" y="386" textLength="976" clip-path="url(#terminal-591293001-line-15)">└──────────────────────────────────────────────────────────────────────────────┘</text><text class="terminal-591293001-r2" x="976" y="386" textLength="12.2" clip-path="url(#terminal-591293001-line-15)">
+</text>
+    </g>
+    </g>
+</svg>

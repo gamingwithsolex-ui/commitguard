@@ -26,6 +26,9 @@
 
 - Updated tests/e2e/conftest.py, tests/e2e/test_tier1_features.py, tests/e2e/test_tier2_boundaries.py, tests/e2e/test_tier3_combinations.py, tests/e2e/test_tier4_scenarios.py: Applied Challenger R2b harness hardening fixes (venv PATH injection and git config isolation in fixtures, autouse COMMITGUARD_BYPASS cleanup, REPO_ROOT-anchored paths, strict diff chunk and merge commit assertions, and secret-block output check).
 
+## 2026-11-28
+- Created assets/banner.svg, assets/demo-pass1.svg, assets/demo-pass2.svg; updated README.md: Upgraded documentation with custom vector hero banner, authentic Rich terminal SVGs, feature matrix, accurate CLI/provider/detector reference tables, and styled Mermaid pipeline.
+
 ## 2026-11-26
 - Updated tests/test_sanitizer.py, tests/test_secret_scanner.py, tests/e2e/test_tier1_features.py, tests/e2e/test_tier2_boundaries.py, tests/e2e/test_tier3_combinations.py, tests/e2e/test_tier4_scenarios.py: Concatenated synthetic Stripe test tokens to prevent GitHub Push Protection blocks while preserving full regex test coverage.
 - Created src/commitguard/core/sanitizer.py: Implemented diff sanitization pipeline with secret/entropy redaction, glob pattern ignore filtering, and diff line truncation.

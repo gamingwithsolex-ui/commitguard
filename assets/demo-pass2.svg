@@ -1,0 +1,159 @@
+<svg class="rich-terminal" viewBox="0 0 994 708.8" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    .terminal-4236806353-matrix {
+        font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-4236806353-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    .terminal-4236806353-r1 { fill: #39c5cf;font-weight: bold }
+.terminal-4236806353-r2 { fill: #e6edf3 }
+.terminal-4236806353-r3 { fill: #ffffff;font-weight: bold }
+.terminal-4236806353-r4 { fill: #8f959b }
+.terminal-4236806353-r5 { fill: #277d85;font-weight: bold }
+.terminal-4236806353-r6 { fill: #8f959b;font-weight: bold }
+.terminal-4236806353-r7 { fill: #e6edf3;font-style: italic; }
+.terminal-4236806353-r8 { fill: #39c5cf;font-weight: bold;font-style: italic; }
+.terminal-4236806353-r9 { fill: #f2cc60 }
+.terminal-4236806353-r10 { fill: #39c5cf }
+.terminal-4236806353-r11 { fill: #e6edf3;font-weight: bold }
+.terminal-4236806353-r12 { fill: #8f959b;font-style: italic; }
+.terminal-4236806353-r13 { fill: #0d1117;font-weight: bold }
+.terminal-4236806353-r14 { fill: #f85149 }
+.terminal-4236806353-r15 { fill: #f85149;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-4236806353-clip-terminal">
+      <rect x="0" y="0" width="975.0" height="657.8" />
+    </clipPath>
+    <clipPath id="terminal-4236806353-line-0">
+    <rect x="0" y="1.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-1">
+    <rect x="0" y="25.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-2">
+    <rect x="0" y="50.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-3">
+    <rect x="0" y="74.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-4">
+    <rect x="0" y="99.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-5">
+    <rect x="0" y="123.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-6">
+    <rect x="0" y="147.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-7">
+    <rect x="0" y="172.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-8">
+    <rect x="0" y="196.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-9">
+    <rect x="0" y="221.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-10">
+    <rect x="0" y="245.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-11">
+    <rect x="0" y="269.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-12">
+    <rect x="0" y="294.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-13">
+    <rect x="0" y="318.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-14">
+    <rect x="0" y="343.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-15">
+    <rect x="0" y="367.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-16">
+    <rect x="0" y="391.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-17">
+    <rect x="0" y="416.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-18">
+    <rect x="0" y="440.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-19">
+    <rect x="0" y="465.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-20">
+    <rect x="0" y="489.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-21">
+    <rect x="0" y="513.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-22">
+    <rect x="0" y="538.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-23">
+    <rect x="0" y="562.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-24">
+    <rect x="0" y="587.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4236806353-line-25">
+    <rect x="0" y="611.5" width="976" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#0d1117" stroke="#30363d" stroke-width="1" x="1" y="1" width="992" height="706.8" rx="12"/><text class="terminal-4236806353-title" fill="#e6edf3" text-anchor="middle" x="496" y="27">Pass&#160;2&#160;—&#160;Context-Aware&#160;AI&#160;Code&#160;Review</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-4236806353-clip-terminal)">
+    <rect fill="#f85149" x="24.4" y="147.9" width="109.8" height="24.65" shape-rendering="crispEdges"/><rect fill="#f2cc60" x="36.6" y="294.3" width="97.6" height="24.65" shape-rendering="crispEdges"/>
+    <g class="terminal-4236806353-matrix">
+    <text class="terminal-4236806353-r1" x="0" y="20" textLength="12.2" clip-path="url(#terminal-4236806353-line-0)">$</text><text class="terminal-4236806353-r3" x="24.4" y="20" textLength="207.4" clip-path="url(#terminal-4236806353-line-0)">commitguard&#160;check</text><text class="terminal-4236806353-r4" x="256.2" y="20" textLength="85.4" clip-path="url(#terminal-4236806353-line-0)">#&#160;Pass&#160;</text><text class="terminal-4236806353-r5" x="341.6" y="20" textLength="12.2" clip-path="url(#terminal-4236806353-line-0)">1</text><text class="terminal-4236806353-r4" x="353.8" y="20" textLength="183" clip-path="url(#terminal-4236806353-line-0)">&#160;clean&#160;-&gt;&#160;Pass&#160;</text><text class="terminal-4236806353-r5" x="536.8" y="20" textLength="12.2" clip-path="url(#terminal-4236806353-line-0)">2</text><text class="terminal-4236806353-r4" x="549" y="20" textLength="134.2" clip-path="url(#terminal-4236806353-line-0)">&#160;AI&#160;Review&#160;</text><text class="terminal-4236806353-r6" x="683.2" y="20" textLength="12.2" clip-path="url(#terminal-4236806353-line-0)">(</text><text class="terminal-4236806353-r4" x="695.4" y="20" textLength="85.4" clip-path="url(#terminal-4236806353-line-0)">gemini-</text><text class="terminal-4236806353-r5" x="780.8" y="20" textLength="36.6" clip-path="url(#terminal-4236806353-line-0)">2.5</text><text class="terminal-4236806353-r4" x="817.4" y="20" textLength="73.2" clip-path="url(#terminal-4236806353-line-0)">-flash</text><text class="terminal-4236806353-r6" x="890.6" y="20" textLength="12.2" clip-path="url(#terminal-4236806353-line-0)">)</text><text class="terminal-4236806353-r2" x="976" y="20" textLength="12.2" clip-path="url(#terminal-4236806353-line-0)">
+</text><text class="terminal-4236806353-r2" x="976" y="44.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-1)">
+</text><text class="terminal-4236806353-r8" x="280.6" y="68.8" textLength="402.6" clip-path="url(#terminal-4236806353-line-2)">🤖&#160;Pass&#160;2:&#160;AI&#160;Code&#160;Review&#160;Findings</text><text class="terminal-4236806353-r2" x="976" y="68.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-2)">
+</text><text class="terminal-4236806353-r2" x="0" y="93.2" textLength="976" clip-path="url(#terminal-4236806353-line-3)">┌────────────┬──────────┬─────────────────────────┬────────────────────────────┐</text><text class="terminal-4236806353-r2" x="976" y="93.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-3)">
+</text><text class="terminal-4236806353-r2" x="0" y="117.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-4)">│</text><text class="terminal-4236806353-r1" x="24.4" y="117.6" textLength="122" clip-path="url(#terminal-4236806353-line-4)">&#160;Severity&#160;</text><text class="terminal-4236806353-r2" x="158.6" y="117.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-4)">│</text><text class="terminal-4236806353-r1" x="183" y="117.6" textLength="97.6" clip-path="url(#terminal-4236806353-line-4)">Category</text><text class="terminal-4236806353-r2" x="292.8" y="117.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-4)">│</text><text class="terminal-4236806353-r1" x="317.2" y="117.6" textLength="280.6" clip-path="url(#terminal-4236806353-line-4)">Location&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-4236806353-r2" x="610" y="117.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-4)">│</text><text class="terminal-4236806353-r1" x="634.4" y="117.6" textLength="317.2" clip-path="url(#terminal-4236806353-line-4)">Finding&#160;&amp;&#160;Suggested&#160;Fix&#160;&#160;&#160;</text><text class="terminal-4236806353-r2" x="963.8" y="117.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-4)">│</text><text class="terminal-4236806353-r2" x="976" y="117.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-4)">
+</text><text class="terminal-4236806353-r2" x="0" y="142" textLength="976" clip-path="url(#terminal-4236806353-line-5)">├────────────┼──────────┼─────────────────────────┼────────────────────────────┤</text><text class="terminal-4236806353-r2" x="976" y="142" textLength="12.2" clip-path="url(#terminal-4236806353-line-5)">
+</text><text class="terminal-4236806353-r2" x="0" y="166.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-6)">│</text><text class="terminal-4236806353-r3" x="24.4" y="166.4" textLength="109.8" clip-path="url(#terminal-4236806353-line-6)">&#160;CRITICAL</text><text class="terminal-4236806353-r2" x="158.6" y="166.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-6)">│</text><text class="terminal-4236806353-r9" x="183" y="166.4" textLength="97.6" clip-path="url(#terminal-4236806353-line-6)">SECURITY</text><text class="terminal-4236806353-r2" x="292.8" y="166.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-6)">│</text><text class="terminal-4236806353-r10" x="317.2" y="166.4" textLength="280.6" clip-path="url(#terminal-4236806353-line-6)">payments/checkout.py:42</text><text class="terminal-4236806353-r2" x="610" y="166.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-6)">│</text><text class="terminal-4236806353-r11" x="634.4" y="166.4" textLength="280.6" clip-path="url(#terminal-4236806353-line-6)">SQL&#160;injection&#160;risk&#160;via&#160;</text><text class="terminal-4236806353-r2" x="963.8" y="166.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-6)">│</text><text class="terminal-4236806353-r2" x="976" y="166.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-6)">
+</text><text class="terminal-4236806353-r2" x="0" y="190.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-7)">│</text><text class="terminal-4236806353-r2" x="158.6" y="190.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-7)">│</text><text class="terminal-4236806353-r2" x="292.8" y="190.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-7)">│</text><text class="terminal-4236806353-r2" x="610" y="190.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-7)">│</text><text class="terminal-4236806353-r11" x="634.4" y="190.8" textLength="183" clip-path="url(#terminal-4236806353-line-7)">f-string&#160;query&#160;</text><text class="terminal-4236806353-r2" x="963.8" y="190.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-7)">│</text><text class="terminal-4236806353-r2" x="976" y="190.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-7)">
+</text><text class="terminal-4236806353-r2" x="0" y="215.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-8)">│</text><text class="terminal-4236806353-r2" x="158.6" y="215.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-8)">│</text><text class="terminal-4236806353-r2" x="292.8" y="215.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-8)">│</text><text class="terminal-4236806353-r2" x="610" y="215.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-8)">│</text><text class="terminal-4236806353-r11" x="634.4" y="215.2" textLength="158.6" clip-path="url(#terminal-4236806353-line-8)">interpolation</text><text class="terminal-4236806353-r2" x="963.8" y="215.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-8)">│</text><text class="terminal-4236806353-r2" x="976" y="215.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-8)">
+</text><text class="terminal-4236806353-r2" x="0" y="239.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-9)">│</text><text class="terminal-4236806353-r2" x="158.6" y="239.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-9)">│</text><text class="terminal-4236806353-r2" x="292.8" y="239.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-9)">│</text><text class="terminal-4236806353-r2" x="610" y="239.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-9)">│</text><text class="terminal-4236806353-r12" x="634.4" y="239.6" textLength="280.6" clip-path="url(#terminal-4236806353-line-9)">Fix:&#160;Use&#160;parameterized&#160;</text><text class="terminal-4236806353-r2" x="963.8" y="239.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-9)">│</text><text class="terminal-4236806353-r2" x="976" y="239.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-9)">
+</text><text class="terminal-4236806353-r2" x="0" y="264" textLength="12.2" clip-path="url(#terminal-4236806353-line-10)">│</text><text class="terminal-4236806353-r2" x="158.6" y="264" textLength="12.2" clip-path="url(#terminal-4236806353-line-10)">│</text><text class="terminal-4236806353-r2" x="292.8" y="264" textLength="12.2" clip-path="url(#terminal-4236806353-line-10)">│</text><text class="terminal-4236806353-r2" x="610" y="264" textLength="12.2" clip-path="url(#terminal-4236806353-line-10)">│</text><text class="terminal-4236806353-r12" x="634.4" y="264" textLength="317.2" clip-path="url(#terminal-4236806353-line-10)">query:&#160;cursor.execute(sql,</text><text class="terminal-4236806353-r2" x="963.8" y="264" textLength="12.2" clip-path="url(#terminal-4236806353-line-10)">│</text><text class="terminal-4236806353-r2" x="976" y="264" textLength="12.2" clip-path="url(#terminal-4236806353-line-10)">
+</text><text class="terminal-4236806353-r2" x="0" y="288.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-11)">│</text><text class="terminal-4236806353-r2" x="158.6" y="288.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-11)">│</text><text class="terminal-4236806353-r2" x="292.8" y="288.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-11)">│</text><text class="terminal-4236806353-r2" x="610" y="288.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-11)">│</text><text class="terminal-4236806353-r12" x="634.4" y="288.4" textLength="146.4" clip-path="url(#terminal-4236806353-line-11)">(order_id,))</text><text class="terminal-4236806353-r2" x="963.8" y="288.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-11)">│</text><text class="terminal-4236806353-r2" x="976" y="288.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-11)">
+</text><text class="terminal-4236806353-r2" x="0" y="312.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-12)">│</text><text class="terminal-4236806353-r13" x="36.6" y="312.8" textLength="97.6" clip-path="url(#terminal-4236806353-line-12)">&#160;WARNING</text><text class="terminal-4236806353-r2" x="158.6" y="312.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-12)">│</text><text class="terminal-4236806353-r9" x="183" y="312.8" textLength="97.6" clip-path="url(#terminal-4236806353-line-12)">BUG&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-4236806353-r2" x="292.8" y="312.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-12)">│</text><text class="terminal-4236806353-r10" x="317.2" y="312.8" textLength="280.6" clip-path="url(#terminal-4236806353-line-12)">payments/checkout.py:57</text><text class="terminal-4236806353-r2" x="610" y="312.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-12)">│</text><text class="terminal-4236806353-r11" x="634.4" y="312.8" textLength="256.2" clip-path="url(#terminal-4236806353-line-12)">DB&#160;connection&#160;opened&#160;</text><text class="terminal-4236806353-r2" x="963.8" y="312.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-12)">│</text><text class="terminal-4236806353-r2" x="976" y="312.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-12)">
+</text><text class="terminal-4236806353-r2" x="0" y="337.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-13)">│</text><text class="terminal-4236806353-r2" x="158.6" y="337.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-13)">│</text><text class="terminal-4236806353-r2" x="292.8" y="337.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-13)">│</text><text class="terminal-4236806353-r2" x="610" y="337.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-13)">│</text><text class="terminal-4236806353-r11" x="634.4" y="337.2" textLength="280.6" clip-path="url(#terminal-4236806353-line-13)">without&#160;context&#160;manager</text><text class="terminal-4236806353-r2" x="963.8" y="337.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-13)">│</text><text class="terminal-4236806353-r2" x="976" y="337.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-13)">
+</text><text class="terminal-4236806353-r2" x="0" y="361.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-14)">│</text><text class="terminal-4236806353-r2" x="158.6" y="361.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-14)">│</text><text class="terminal-4236806353-r2" x="292.8" y="361.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-14)">│</text><text class="terminal-4236806353-r2" x="610" y="361.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-14)">│</text><text class="terminal-4236806353-r12" x="634.4" y="361.6" textLength="317.2" clip-path="url(#terminal-4236806353-line-14)">Fix:&#160;Wrap&#160;connection&#160;with&#160;</text><text class="terminal-4236806353-r2" x="963.8" y="361.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-14)">│</text><text class="terminal-4236806353-r2" x="976" y="361.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-14)">
+</text><text class="terminal-4236806353-r2" x="0" y="386" textLength="12.2" clip-path="url(#terminal-4236806353-line-15)">│</text><text class="terminal-4236806353-r2" x="158.6" y="386" textLength="12.2" clip-path="url(#terminal-4236806353-line-15)">│</text><text class="terminal-4236806353-r2" x="292.8" y="386" textLength="12.2" clip-path="url(#terminal-4236806353-line-15)">│</text><text class="terminal-4236806353-r2" x="610" y="386" textLength="12.2" clip-path="url(#terminal-4236806353-line-15)">│</text><text class="terminal-4236806353-r12" x="634.4" y="386" textLength="317.2" clip-path="url(#terminal-4236806353-line-15)">`with&#160;sqlite3.connect(...)</text><text class="terminal-4236806353-r2" x="963.8" y="386" textLength="12.2" clip-path="url(#terminal-4236806353-line-15)">│</text><text class="terminal-4236806353-r2" x="976" y="386" textLength="12.2" clip-path="url(#terminal-4236806353-line-15)">
+</text><text class="terminal-4236806353-r2" x="0" y="410.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-16)">│</text><text class="terminal-4236806353-r2" x="158.6" y="410.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-16)">│</text><text class="terminal-4236806353-r2" x="292.8" y="410.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-16)">│</text><text class="terminal-4236806353-r2" x="610" y="410.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-16)">│</text><text class="terminal-4236806353-r12" x="634.4" y="410.4" textLength="109.8" clip-path="url(#terminal-4236806353-line-16)">as&#160;conn:`</text><text class="terminal-4236806353-r2" x="963.8" y="410.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-16)">│</text><text class="terminal-4236806353-r2" x="976" y="410.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-16)">
+</text><text class="terminal-4236806353-r2" x="0" y="434.8" textLength="976" clip-path="url(#terminal-4236806353-line-17)">└────────────┴──────────┴─────────────────────────┴────────────────────────────┘</text><text class="terminal-4236806353-r2" x="976" y="434.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-17)">
+</text><text class="terminal-4236806353-r2" x="976" y="459.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-18)">
+</text><text class="terminal-4236806353-r14" x="0" y="483.6" textLength="24.4" clip-path="url(#terminal-4236806353-line-19)">┌─</text><text class="terminal-4236806353-r14" x="24.4" y="483.6" textLength="268.4" clip-path="url(#terminal-4236806353-line-19)">──────────────────────</text><text class="terminal-4236806353-r15" x="305" y="483.6" textLength="353.8" clip-path="url(#terminal-4236806353-line-19)">Commit&#160;Blocked&#160;by&#160;CommitGuard</text><text class="terminal-4236806353-r14" x="671" y="483.6" textLength="280.6" clip-path="url(#terminal-4236806353-line-19)">───────────────────────</text><text class="terminal-4236806353-r14" x="951.6" y="483.6" textLength="24.4" clip-path="url(#terminal-4236806353-line-19)">─┐</text><text class="terminal-4236806353-r2" x="976" y="483.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-19)">
+</text><text class="terminal-4236806353-r14" x="0" y="508" textLength="12.2" clip-path="url(#terminal-4236806353-line-20)">│</text><text class="terminal-4236806353-r15" x="24.4" y="508" textLength="829.6" clip-path="url(#terminal-4236806353-line-20)">✖&#160;Found&#160;1&#160;issue(s)&#160;meeting&#160;or&#160;exceeding&#160;severity&#160;threshold&#160;CRITICAL:</text><text class="terminal-4236806353-r14" x="963.8" y="508" textLength="12.2" clip-path="url(#terminal-4236806353-line-20)">│</text><text class="terminal-4236806353-r2" x="976" y="508" textLength="12.2" clip-path="url(#terminal-4236806353-line-20)">
+</text><text class="terminal-4236806353-r14" x="0" y="532.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-21)">│</text><text class="terminal-4236806353-r15" x="24.4" y="532.4" textLength="927.2" clip-path="url(#terminal-4236806353-line-21)">•&#160;[CRITICAL]&#160;payments/checkout.py:42&#160;-&#160;SQL&#160;injection&#160;risk&#160;via&#160;f-string&#160;query</text><text class="terminal-4236806353-r14" x="963.8" y="532.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-21)">│</text><text class="terminal-4236806353-r2" x="976" y="532.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-21)">
+</text><text class="terminal-4236806353-r14" x="0" y="556.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-22)">│</text><text class="terminal-4236806353-r15" x="24.4" y="556.8" textLength="158.6" clip-path="url(#terminal-4236806353-line-22)">interpolation</text><text class="terminal-4236806353-r14" x="963.8" y="556.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-22)">│</text><text class="terminal-4236806353-r2" x="976" y="556.8" textLength="12.2" clip-path="url(#terminal-4236806353-line-22)">
+</text><text class="terminal-4236806353-r14" x="0" y="581.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-23)">│</text><text class="terminal-4236806353-r14" x="963.8" y="581.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-23)">│</text><text class="terminal-4236806353-r2" x="976" y="581.2" textLength="12.2" clip-path="url(#terminal-4236806353-line-23)">
+</text><text class="terminal-4236806353-r14" x="0" y="605.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-24)">│</text><text class="terminal-4236806353-r15" x="24.4" y="605.6" textLength="646.6" clip-path="url(#terminal-4236806353-line-24)">Please&#160;resolve&#160;the&#160;critical&#160;issues&#160;before&#160;committing.</text><text class="terminal-4236806353-r14" x="963.8" y="605.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-24)">│</text><text class="terminal-4236806353-r2" x="976" y="605.6" textLength="12.2" clip-path="url(#terminal-4236806353-line-24)">
+</text><text class="terminal-4236806353-r14" x="0" y="630" textLength="12.2" clip-path="url(#terminal-4236806353-line-25)">│</text><text class="terminal-4236806353-r15" x="24.4" y="630" textLength="854" clip-path="url(#terminal-4236806353-line-25)">Emergency&#160;bypass:&#160;git&#160;commit&#160;--no-verify&#160;or&#160;commitguard&#160;check&#160;--bypass</text><text class="terminal-4236806353-r14" x="963.8" y="630" textLength="12.2" clip-path="url(#terminal-4236806353-line-25)">│</text><text class="terminal-4236806353-r2" x="976" y="630" textLength="12.2" clip-path="url(#terminal-4236806353-line-25)">
+</text><text class="terminal-4236806353-r14" x="0" y="654.4" textLength="976" clip-path="url(#terminal-4236806353-line-26)">└──────────────────────────────────────────────────────────────────────────────┘</text><text class="terminal-4236806353-r2" x="976" y="654.4" textLength="12.2" clip-path="url(#terminal-4236806353-line-26)">
+</text>
+    </g>
+    </g>
+</svg>

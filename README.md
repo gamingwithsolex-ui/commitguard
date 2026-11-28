@@ -1,125 +1,234 @@
 <div align="center">
 
-# 🛡️ CommitGuard
+<a href="https://github.com/gamingwithsolex-ui/commitguard">
+  <img src="assets/banner.svg" alt="CommitGuard — Automated Pre-Commit Security & Context-Aware AI Code Reviewer" width="100%" />
+</a>
 
-**Automated Pre-Commit Security & Context-Aware AI Code Reviewer**
+<br />
 
-*Prevent leaked credentials and catch critical logic bugs before code leaves your machine.*
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
+[![CLI: Typer + Rich](https://img.shields.io/badge/UI-Typer_%2B_Rich-06B6D4?style=for-the-badge)](https://github.com/fastapi/typer)
+[![Pass 1: Offline](https://img.shields.io/badge/Pass_1-Offline_%3C50ms-22C55E?style=for-the-badge)](#-pass-1--offline-secret--entropy-engine)
+[![AI: Gemini | OpenAI | Ollama](https://img.shields.io/badge/Pass_2-Gemini_%7C_OpenAI_%7C_Ollama-6366F1?style=for-the-badge)](#-pass-2--context-aware-ai-reviewer)
 
-[![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
-[![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+<p>
+  <a href="#-why-commitguard">Why CommitGuard</a> &bull;
+  <a href="#-terminal-preview">Preview</a> &bull;
+  <a href="#-quickstart">Quickstart</a> &bull;
+  <a href="#-architecture-pipeline">Architecture</a> &bull;
+  <a href="#-detection-capabilities">Detection Engine</a> &bull;
+  <a href="#-configuration-reference">Config</a> &bull;
+  <a href="#-cli--environment-reference">CLI</a> &bull;
+  <a href="#-emergency-bypass">Bypass</a>
+</p>
 
 </div>
 
 ---
 
-## 💡 The Problem & The Solution
+## ⚡ Why CommitGuard?
 
-* **Accidental Credential Leaks Are Costly:** Pushing an AWS key, Stripe token, or private key triggers immediate revocation workflows, exposed infrastructure, and potential security breaches. CommitGuard runs an offline (<50ms) regex and Shannon entropy scanner on staged changes before any git commit is permitted.
-* **Context-Free Linters Miss Logic Bugs:** Traditional linters check formatting and AST rules but cannot evaluate application semantics, SQL/XSS injection vulnerabilities, or business rule violations. CommitGuard’s context-aware AI Pass evaluates staged additions against your team's specific rules.
-* **Developer Friction Kills Adoption:** Slow pre-commit hooks disrupt developer flow. CommitGuard operates completely offline for credential checks, sanitizes diffs, and offers instant zero-config bypasses for emergencies.
+Most security checks run **too late**—after secrets are already baked into Git history or broken logic hits a pull request. CommitGuard puts a zero-friction, two-stage security gate directly inside `git commit`:
+
+* **Zero-Latency Credential Firewall (`<50ms` Offline):** Pass 1 scans staged additions locally using precompiled vendor patterns, credential heuristics, and Shannon entropy *before* any external network call is made.
+* **Privacy-First Diff Sanitization:** Before Pass 2 sends a diff to an LLM, CommitGuard strips ignored paths (`.lock`, `tests/**`, assets), redacts residual tokens with `[REDACTED]`, and caps payload size.
+* **Context-Aware Code Review (Cloud or 100% Local):** Evaluate staged diffs against your team's `.commitguard.yaml` rules via **Google Gemini**, **OpenAI-compatible APIs**, or **local Ollama** for completely air-gapped workflows.
+
+| Capability | Standard Linters (`flake8`/`eslint`) | Regex-Only Pre-Commit Hooks | Cloud PR Review Bots | **CommitGuard** |
+| :--- | :---: | :---: | :---: | :---: |
+| Stops AWS/Stripe/OpenAI/GitHub keys pre-commit | ❌ | ⚠️ Patterns only | ❌ Runs *after* push | ✅ **Patterns + Entropy (`<50ms`)** |
+| Catches SQLi, XSS, race & logic bugs in diffs | ❌ | ❌ | ⚠️ Post-commit only | ✅ **Context-aware Pass 2 AI** |
+| Enforces natural-language team rules (`.commitguard.yaml`) | ❌ | ❌ | ⚠️ Generic defaults | ✅ **Custom YAML rule list** |
+| Sanitizes secrets before calling external LLMs | — | — | ❌ Full repo access | ✅ **Redacted staged diff only** |
+| Supports 100% offline / air-gapped review | ✅ | ✅ | ❌ | ✅ **Pass 1 + Local Ollama** |
 
 ---
 
-## 🖥️ Terminal Output Preview
+## 🖥️ Terminal Preview
 
-```text
-$ git commit -m "Add customer payment processor"
+CommitGuard inspects **only staged additions** (`git diff --cached --unified=3`), automatically skipping deleted files and binary assets, and renders structured Rich diagnostics:
 
- commitguard  v0.1.0 
+### Pass 1 — Instant Secret & Entropy Blocker (Offline, `<50ms`)
 
-🚨 Pass 1: Leaked Secrets Detected (Commit Blocked)
-┌──────────────────┬──────┬─────────────────┬──────────────────────────────┐
-│ File             │ Line │ Secret Type     │ Masked Preview               │
-├──────────────────┼──────┼─────────────────┼──────────────────────────────┤
-│ payments/gate.py │   42 │ AWS Access Key  │ AKIA...MPLE                  │
-│ payments/gate.py │   43 │ Stripe Live Key │ sk_live_...9a2f              │
-└──────────────────┴──────┴─────────────────┴──────────────────────────────┘
+<div align="center">
+  <img src="assets/demo-pass1.svg" alt="CommitGuard Pass 1 Offline Secret Gate Output" width="100%" />
+</div>
 
-🤖 Pass 2: AI Code Review Findings
-┌──────────┬──────────┬──────────────────┬──────────────────────────────────────────────────────────────┐
-│ Severity │ Category │ Location         │ Finding & Suggested Fix                                      │
-├──────────┼──────────┼──────────────────┼──────────────────────────────────────────────────────────────┤
-│ CRITICAL │ SECURITY │ payments/gate.py │ SQL Injection: raw query string formatting with f-string     │
-│          │          │                  │ Fix: Use parameterized query cursor.execute(sql, (user_id,)) │
-│ WARNING  │ BUG      │ payments/gate.py │ Unhandled StripeError exception in payment webhook handler   │
-│          │          │                  │ Fix: Add except stripe.error.StripeError block with retry    │
-└──────────┴──────────┴──────────────────┴──────────────────────────────────────────────────────────────┘
+### Pass 2 — Context-Aware AI Security & Logic Reviewer
 
-╭────────────────────────────── Commit Blocked by CommitGuard ──────────────────────────────╮
-│ ✖ Found 1 critical issue(s) meeting or exceeding severity threshold CRITICAL.             │
-│ Please resolve the critical issues before committing.                                     │
-│ To bypass checks in an emergency, use: git commit --no-verify or commitguard check --bypass│
-╰───────────────────────────────────────────────────────────────────────────────────────────╯
+<div align="center">
+  <img src="assets/demo-pass2.svg" alt="CommitGuard Pass 2 AI Code Review Output" width="100%" />
+</div>
+
+<details>
+<summary><b>View plain-text staged diff &amp; clean-pass output example</b></summary>
+
+```diff
+# Example staged change evaluated by Pass 2 (after removing hardcoded credentials):
++ def get_order(order_id: str):
++     conn = sqlite3.connect("orders.db")
++     return conn.execute(f"SELECT * FROM orders WHERE id = '{order_id}'").fetchall()
 ```
 
+When both passes succeed cleanly (or only non-blocking `WARNING` / `INFO` suggestions remain below your `severity_threshold`), CommitGuard exits `0`:
+
+```text
+╭──────────────────────────── CommitGuard Passed ────────────────────────────╮
+│ ✔ All security and AI review checks passed cleanly.                        │
+╰────────────────────────────────────────────────────────────────────────────╯
+```
+
+</details>
+
 ---
 
-## 🚀 Quickstart Guide
+## 🚀 Quickstart
 
-### 1. Installation
+### 1. Install CommitGuard
 
-Install CommitGuard via `pip`:
+Requires **Python 3.10+** and `git`.
 
 ```bash
-pip install commitguard
-# Or install locally in editable mode:
+# Install directly from GitHub
+pip install git+https://github.com/gamingwithsolex-ui/commitguard.git
+
+# Or clone and install in editable mode for local development
+git clone https://github.com/gamingwithsolex-ui/commitguard.git
+cd commitguard
 pip install -e .
 ```
 
-### 2. Initialize Configuration
+### 2. Initialize Rules & Install the Git Hook
 
-Generate a starter `.commitguard.yaml` configuration file in your repository root:
+Inside any Git repository:
 
 ```bash
+# 1. Generate a starter .commitguard.yaml in your repo root
 commitguard init
-```
 
-### 3. Install Git Pre-Commit Hook
-
-Install the automated pre-commit hook into `.git/hooks/pre-commit`:
-
-```bash
+# 2. Install the executable .git/hooks/pre-commit script
 commitguard install
 ```
 
-Now, every `git commit` automatically triggers CommitGuard!
+> [!TIP]
+> `commitguard install` writes a cross-platform POSIX `.git/hooks/pre-commit` script with LF line endings and automatic `.venv` detection—so commits work seamlessly from Windows PowerShell, Git Bash, macOS, Linux, and GUI Git clients.
 
-### 4. Run Manual Check
+### 3. Configure AI Provider (Optional)
 
-Run a manual scan on currently staged files anytime during development:
+Pass 1 runs automatically with **zero API keys**. To unlock Pass 2 AI code reviews, configure your preferred backend:
 
 ```bash
-git add app.py
+# Option A: Google Gemini (Default)
+export GEMINI_API_KEY="your-gemini-api-key"
+
+# Option B: OpenAI (set `provider: openai` in .commitguard.yaml)
+export OPENAI_API_KEY="your-openai-api-key"
+
+# Option C: Local Ollama — 100% Offline (set `provider: ollama` in .commitguard.yaml)
+ollama pull llama3.2
+```
+
+### 4. Stage & Verify Manually
+
+Test CommitGuard on currently staged files before committing:
+
+```bash
+git add src/app.py
 commitguard check
 ```
 
 ---
 
+## 🏗️ Architecture Pipeline
+
+```mermaid
+flowchart TD
+    A["git commit / commitguard check"] --> B{"Bypass Flag or<br/>COMMITGUARD_BYPASS=1?"}
+    B -- "Yes" --> BYPASS["⚠️ Bypass Notice<br/>Allow Commit (Exit 0)"]
+    B -- "No" --> C["Extract Staged Diff<br/>git diff --cached --unified=3<br/>(Ignore deletions & binaries)"]
+
+    subgraph P1["Pass 1 — Offline Secret Gate (<50ms, 0 Network Calls)"]
+        direction TB
+        D["Tier 1: Vendor & Credential Regexes<br/>(AWS, Stripe, OpenAI, Gemini, GitHub, PEM, .env)"] --> E["Tier 2: Shannon Entropy Engine<br/>(False-positive suppression: UUIDs, SHAs, URIs, code refs)"]
+    end
+
+    C --> D
+    E --> F{"Secrets Detected?"}
+    F -- "Yes" --> G["🚨 Render Masked Secrets Table<br/>Block Commit (Exit 1)"]
+
+    subgraph SAN["Privacy & Payload Firewall"]
+        H["Diff Sanitizer Pipeline<br/>Filter ignore globs • Redact literals • Truncate max_diff_lines"]
+    end
+
+    F -- "No" --> H
+
+    subgraph P2["Pass 2 — Context-Aware AI Reviewer"]
+        I["Send Sanitized Diff + Custom Rules<br/>Gemini | OpenAI | Local Ollama"] --> J{"Finding Severity >=<br/>severity_threshold?"}
+    end
+
+    H --> I
+    J -- "Yes (e.g. CRITICAL)" --> K["❌ Render Findings + Fix Table<br/>Block Commit (Exit 1)"]
+    J -- "No (Clean / Below Threshold)" --> L["✔ Render Pass Panel<br/>Allow Commit (Exit 0)"]
+
+    style P1 fill:#0f1f1a,stroke:#10b981,color:#e2e8f0
+    style SAN fill:#0f1b2d,stroke:#06b6d4,color:#e2e8f0
+    style P2 fill:#16172b,stroke:#6366f1,color:#e2e8f0
+    style G fill:#3b1219,stroke:#f85149,color:#ffdcd7
+    style K fill:#3b1219,stroke:#f85149,color:#ffdcd7
+    style L fill:#0f291e,stroke:#3fb950,color:#dafbe1
+```
+
+---
+
+## 🛡️ Detection Capabilities
+
+### Pass 1 — Offline Secret & Entropy Engine
+
+Every staged addition is evaluated locally using fast substring pre-filters, precompiled vendor signatures, and Shannon entropy scoring (`H = -Σ p · log₂(p)`):
+
+| Category | Pattern / Signal Covered | Noise & False-Positive Suppression |
+| :--- | :--- | :--- |
+| **Cloud & Payment Keys** | AWS Access Keys (`AKIA`/`ASIA`/`ABIA`/`ACCA`), AWS Secret Access Keys, Stripe Live & Restricted Keys (`sk_live_`, `rk_live_`) | Word-boundary and assignment context validation |
+| **AI & Dev Platform Tokens** | OpenAI (`sk-`, `sk-proj-`, `sk-admin-`, `sk-svcacct-`), Google Gemini (`AIzaSy...`), GitHub (`ghp_`, `github_pat_`, `gho_`, `ghs_`, `ghr_`) | Strict token prefix & minimum-length checks |
+| **Private Keys & Credentials** | PEM `PRIVATE KEY` headers, `.env`/JSON/YAML `PASSWORD`/`SECRET`/`TOKEN`/`API_KEY`/`DATABASE_URL`, HTTP(S) `user:pass@` URLs, `Bearer` headers | Ignores code lookups (`os.getenv()`, `settings.*`, `process.env.*`), hash keys (`*_hash`, `*_sha256`), and `==` comparisons |
+| **Shannon Entropy (`H >= 4.5`)** | High-randomness quoted strings & unquoted credential assignments (`H >= 3.8` for hex secrets in secret-key context) | Automatically suppresses UUIDs, hex commit/SHA digests, SRI hashes, `s3://`/`gs://`/`arn:aws:` URIs, and placeholders (`dummy`, `example`, `changeme`) |
+
+### Pass 2 — Context-Aware AI Reviewer
+
+| Provider | Config Key | Default Model | Auth / Endpoint | Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| **Google Gemini** | `provider: gemini` | `gemini-2.5-flash` | `GEMINI_API_KEY` | Fast, low-latency cloud security + rule checks |
+| **OpenAI** | `provider: openai` | `gpt-4o-mini` | `OPENAI_API_KEY` | Teams standardized on OpenAI Chat Completions |
+| **Local Ollama** | `provider: ollama` | `llama3.2` | `OLLAMA_HOST` (`http://localhost:11434`) | **100% offline / air-gapped** privacy-first reviews |
+
+Pass 2 classifies every finding by severity (`CRITICAL`, `WARNING`, `INFO`) and category (`SECURITY`, `BUG`, `STYLE`, `RULE_VIOLATION`), attaching an actionable `suggested_fix`. Only findings **at or above** `review.severity_threshold` (default: `CRITICAL`) block the commit.
+
+> [!NOTE]
+> If `GEMINI_API_KEY` / `OPENAI_API_KEY` is unset (or `COMMITGUARD_OFFLINE=1` is active without mock overrides), CommitGuard gracefully runs Pass 1 offline secret checks and skips Pass 2 without stalling your commit.
+
+---
+
 ## ⚙️ Configuration Reference
 
-CommitGuard reads `.commitguard.yaml` from your repository root. Below is a comprehensive configuration example showing how to switch between **Google Gemini**, **OpenAI-compatible APIs**, or **Local Ollama** (100% offline):
+Running `commitguard init` creates `.commitguard.yaml` in your repository root (when omitted, CommitGuard also falls back to built-in zero-config defaults):
 
 ```yaml
-# .commitguard.yaml - CommitGuard Configuration
+# CommitGuard Configuration (.commitguard.yaml)
+# Automated Pre-Commit Security & Context-Aware AI Code Reviewer
 
 review:
   # Minimum severity level to block commits (CRITICAL, WARNING, INFO)
   severity_threshold: CRITICAL
-
-  # Maximum number of diff lines sent to AI reviewer before safe truncation
+  # Maximum diff lines sent to AI reviewer before truncation
   max_diff_lines: 800
-
-  # Custom review rules evaluated during Pass 2
+  # Custom review rules for AI Pass 2
   rules:
     - "Flag SQL injection and unparameterized database queries"
     - "Flag missing error handling, bare except blocks, and unhandled promises"
     - "Flag potential XSS vulnerabilities and unsanitized user inputs"
     - "Flag resource leaks, unclosed connections, and unclosed file handles"
 
-# Ignored paths and glob patterns (skipped from diff review)
 ignore:
   - "tests/**"
   - "test/**"
@@ -135,92 +244,124 @@ ignore:
   - "*.jpg"
   - "*.svg"
 
-# AI Reviewer Settings (Pass 2)
 ai:
-  # Provider options: gemini, openai, ollama
+  # Provider: gemini, openai, or ollama
   provider: gemini
-  # Model name (defaults: gemini-2.5-flash, gpt-4o-mini, llama3.2)
-  model: gemini-2.5-flash
+  # Model name (default: gemini-2.5-flash for gemini, gpt-4o-mini for openai, llama3.2 for ollama)
+  # model: gemini-2.5-flash
   temperature: 0.1
   timeout: 30.0
 
-# Secret Scanner Settings (Pass 1)
 secrets:
-  # Shannon entropy threshold for high-entropy token detection
+  # Shannon entropy threshold for high-entropy secret detection
   entropy_threshold: 4.5
 ```
 
-### Switching LLM Providers
+<details>
+<summary><b>Recipe: 100% Offline Air-Gapped Preset (Ollama) &amp; Strict Mode</b></summary>
 
-* **Google Gemini (Default):**
-  ```bash
-  export GEMINI_API_KEY="your-gemini-api-key"
-  ```
-* **OpenAI / Compatible API:**
-  Set `provider: openai` in `.commitguard.yaml` and export your key:
-  ```bash
-  export OPENAI_API_KEY="your-openai-api-key"
-  ```
-* **Local Ollama (100% Offline):**
-  Set `provider: ollama` in `.commitguard.yaml`. CommitGuard automatically connects to `http://localhost:11434` without sending diffs over the internet:
-  ```yaml
-  ai:
-    provider: ollama
-    model: llama3.2
-  ```
+```yaml
+review:
+  severity_threshold: WARNING   # Block on WARNING and CRITICAL issues
+  max_diff_lines: 1200
+  rules:
+    - "Flag SQL injection, command injection (shell=True), and unsafe deserialization"
+    - "Enforce explicit exception handling and typed public functions"
+
+ai:
+  provider: ollama
+  model: llama3.2
+  temperature: 0.0
+  timeout: 45.0
+
+secrets:
+  entropy_threshold: 4.2        # Tighter entropy gate for high-security repos
+```
+
+</details>
+
+---
+
+## 🔧 CLI & Environment Reference
+
+| Command / Option | Description |
+| :--- | :--- |
+| `commitguard --version` / `-v` | Print installed CommitGuard version and exit. |
+| `commitguard init [--force \| -f] [--config \| -c PATH]` | Generate a starter `.commitguard.yaml` (supports custom paths and `--force` overwrite). |
+| `commitguard install [--git-dir PATH]` | Write executable `.git/hooks/pre-commit` (auto-detects `.git` dirs, worktrees, and submodules). |
+| `commitguard check [--bypass \| -b] [--config \| -c PATH]` | Run Pass 1 + Pass 2 manually on staged files (`git diff --cached --unified=3`). |
+
+| Environment Variable | Default | Purpose |
+| :--- | :--- | :--- |
+| `GEMINI_API_KEY` | — | API key for `provider: gemini`. |
+| `OPENAI_API_KEY` | — | API key for `provider: openai`. |
+| `OLLAMA_HOST` | `http://localhost:11434` | Custom host/port for local or LAN `ollama` server. |
+| `COMMITGUARD_OFFLINE` | `0` | Set to `1` to enforce Pass 1 offline scanning only and skip AI network calls. |
+| `COMMITGUARD_BYPASS` | `0` | Set to `1` to temporarily bypass all checks during hook execution. |
 
 ---
 
 ## 🚨 Emergency Bypass
 
-If you need to bypass CommitGuard for emergency hotfixes, use any of the following standard options:
+> [!CAUTION]
+> Bypassing CommitGuard skips both secret scanning and AI security checks. Only use emergency bypasses when shipping verified hotfixes under time pressure.
 
-1. **Git Flag:**
+1. **Standard Git Hook Skip:**
    ```bash
-   git commit --no-verify -m "Emergency hotfix"
+   git commit --no-verify -m "hotfix: emergency rollback"
    ```
-2. **CLI Bypass Flag:**
+2. **Environment Variable Override:**
+   ```bash
+   COMMITGUARD_BYPASS=1 git commit -m "hotfix: emergency config"
+   ```
+3. **Manual CLI Bypass:**
    ```bash
    commitguard check --bypass
    ```
-3. **Environment Variable:**
-   ```bash
-   export COMMITGUARD_BYPASS=1
-   git commit -m "Emergency release"
-   ```
 
 ---
 
-## 🏗️ Architecture Flow
+## 📦 Project Structure & Development
 
-```mermaid
-flowchart TD
-    A["git commit"] --> B["Extract Staged Unified Diff"]
-    B --> C["Pass 1: Offline Secret & Entropy Scanner (<50ms)"]
-    C --> D{"Leaked Secrets Found?"}
-    D -- "Yes" --> E["🚨 Render Leaked Secrets Table<br/>Block Commit (Exit 1)"]
-    D -- "No" --> F["Diff Sanitizer Pipeline<br/>(Redact tokens, filter ignored files, truncate)"]
-    F --> G["Pass 2: Context-Aware AI Reviewer<br/>(Gemini / OpenAI / Local Ollama)"]
-    G --> H{"Severity >= Threshold?"}
-    H -- "Yes (CRITICAL)" --> I["❌ Render AI Findings Table<br/>Block Commit (Exit 1)"]
-    H -- "No (Clean / Warnings)" --> J["✔ Pass Review<br/>Allow Commit (Exit 0)"]
+<details>
+<summary><b>Explore repository layout &amp; test commands (460 pytest tests)</b></summary>
+
+```text
+commitguard/
+├── assets/                     # README banner and Rich SVG terminal captures
+├── src/commitguard/
+│   ├── cli.py                  # Typer CLI entrypoints (init, install, check)
+│   ├── config.py               # Pydantic v2 .commitguard.yaml schema & defaults
+│   ├── hook.py                 # Cross-platform .git/hooks/pre-commit installer
+│   ├── models.py               # Severity, FindingCategory, DiffChunk & Finding models
+│   ├── core/
+│   │   ├── git.py              # Raw staged unified diff extraction & C-escape path parser
+│   │   ├── entropy.py          # Shannon entropy & benign-literal suppression
+│   │   ├── scanner.py          # Pass 1 offline regex + entropy secret engine
+│   │   ├── sanitizer.py        # Ignore-glob filter, secret redaction & line truncation
+│   │   └── reviewer.py         # Pass 2 AI review orchestrator
+│   ├── providers/              # Gemini, OpenAI, and local Ollama HTTPX clients
+│   └── ui/console.py           # Rich severity badges, tables, and status panels
+└── tests/                      # Unit & E2E suites (460 tests via pytest)
 ```
 
----
+Run the full test suite locally:
 
-## 🤝 Contributing
+```bash
+pip install -e ".[dev]"
+pytest
+```
 
-Contributions are welcome! Please open an issue or pull request on GitHub:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Run tests (`pytest`)
-4. Commit your changes (`git commit -m 'Add amazing feature'`)
-5. Push to the branch (`git push origin feature/amazing-feature`)
-6. Open a Pull Request
+</details>
 
 ---
 
-## 📄 License
+## 🤝 Contributing & License
 
-This project is licensed under the terms of the [MIT License](LICENSE).
+Contributions, bug reports, and new secret-detector PRs are always welcome!
+
+1. Fork the repository and create a branch (`git checkout -b feat/your-feature`).
+2. Install dev dependencies (`pip install -e ".[dev]"`), add tests under `tests/`, and verify `pytest` passes.
+3. Open a Pull Request describing your changes.
+
+Licensed under the [MIT License](LICENSE).
