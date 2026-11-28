@@ -1,0 +1,1 @@
+"""CommitGuard test suite."""
